@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Futuristic AI Landing page - Smart ToolBox">
+    <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff6b00'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-14c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6z'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <i class="ri-ai-generate-3d-line"></i><span>ToolBox</span>
+            </a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="#" class="nav__link">Home</a></li>
+                    <li><a href="#" class="nav__link">Tools</a></li>
+                    <li><a href="#" class="nav__link">Prices</a></li>
+                    <li><a href="#" class="nav__link">Special</a></li>
+                    <li><a href="#" class="nav__link">Contact</a></li>
+                </ul>
+                <button class="nav__close" id="nav-close" aria-label="Close menu">
+                    <i class="ri-close-large-line"></i>
+                </button>
+            </div>
+            <button class="nav__toggler" id="nav-toggle" aria-label="Toggle menu">
+                <i class="ri-menu-fill"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="home" id="home">
+            <img src="img/landing image.jpg" alt="Futuristic AI" class="home__bg" id="home-bg">
+            <div class="home__boxes" id="boxes-grid">
+                <div class="home__box"></div><div class="home__box"></div><div class="home__box"></div><div class="home__box"></div>
+                <div class="home__box"></div><div class="home__box"></div><div class="home__box"></div><div class="home__box"></div>
+                <div class="home__box"></div><div class="home__box"></div><div class="home__box"></div><div class="home__box"></div>
+                <div class="home__box"></div><div class="home__box"></div><div class="home__box"></div><div class="home__box"></div>
+            </div>
+            <div class="glow-effect"></div>
+            <div class="home__container container">
+                <div class="home__data">
+                    <i class="ri-ai-generate-3d-line home__icon"></i>
+                    <h1 class="home__title">Build with the <br> AI Smart Toolbox</h1>
+                    <p class="home__description">
+                        Create and connect intelligent AI tools to boost the work
+                        of developers and businesses, connecting multiple AI
+                        configurations and accelerating workflow between users.
+                    </p>
+                    <div class="home__buttons">
+                        <a href="#" class="home__button">Apply for Beta <i class="ri-arrow-right-line"></i></a>
+                        <a href="#" class="home__button home__button-ghost">Learn More <i class="ri-rocket-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- External Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.0/dist/SplitText.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
